@@ -46,22 +46,22 @@ if only barcode is provide title and artist are ignored<br>
 
 ### Results in array output
 
-Array
-(
-    [0] => Array
-        (
-            [id] => 5a6e693a-5c38-41d3-a9aa-cd1951a61b1c
-            [title] => Who Made Who
-            [artist] => AC/DC
-            [format] => CD
-            [countryCode] => US
-            [date] => 1986-05-20
-            [label] =>
-            [catalogNumber] => Array
-                (
-                )
-            [barcode] =>
-            [type] => Album
-            [status] => Official
-        )
-)
+> Array
+> (
+>     [0] => Array
+>         (
+>             [id] => 5a6e693a-5c38-41d3-a9aa-cd1951a61b1c
+>             [title] => Who Made Who
+>             [artist] => AC/DC
+>             [format] => CD
+>             [countryCode] => US
+>             [date] => 1986-05-20
+>             [label] =>
+>             [catalogNumber] => Array
+>                 (
+>                 )
+>             [barcode] =>
+>             [type] => Album
+>             [status] => Official
+>         )
+> )
