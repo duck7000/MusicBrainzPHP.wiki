@@ -32,7 +32,7 @@ if only barcode is provide title and artist are ignored<br>
 
 @return Title[] array of Titles<br>
      array[]
->      id: string title id
+>      [id]: string title id
 >      title: string title name
 >      artist: string artist for title (if multiple artists returns Various Artists)
 >      format: string format of the title e.g CD
@@ -43,19 +43,3 @@ if only barcode is provide title and artist are ignored<br>
 >      barcode: string barcode found on the back cover for this title
 >      type: string type of this title e.g Album
 >      status: string status of this title e.g original or bootleg
-
-### Results in array output
-
->              [id] => 5a6e693a-5c38-41d3-a9aa-cd1951a61b1c<br>
->              [title] => Who Made Who<br>
->              [artist] => AC/DC<br>
->              [format] => CD<br>
->              [countryCode] => US<br>
->              [date] => 1986-05-20<br>
->              [label] =><br>
->              [catalogNumber] => Array<br>
->                  (<br>
->                  )<br>
->              [barcode] =><br>
->              [type] => Album<br>
->              [status] => Official<br>
