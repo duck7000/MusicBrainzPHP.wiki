@@ -13,8 +13,8 @@ if only barcode is provide title and artist are ignored<br>
 `$results = $music->search("", "", "724383065820"); // barcode, artist and title are ignored`<br>
 
 ### Config Options:
-* $titleSearchAmount: 25 (this limits the search results), default: 25 , range:1-100 1 and 100 included<br>
-* $titleSearchFormat: CD (this searches only on this format) Default: CD, insensitive to case, spaces, and separators<br>
+* $titleSearchAmount: 25 (this limits the search results), default: 25 , range:1-100 (1 and 100 included)<br>
+* $titleSearchFormat: CD (this searches only on this format) Default: CD, (insensitive to case, spaces, and separators)<br>
 *    Possible format types:<br>
 >       CD
 >       Vinyl
@@ -33,8 +33,8 @@ if only barcode is provide title and artist are ignored<br>
 @return Title[] array of Titles<br>
      array[]
 >      id: string title id
->      title: string title
->      artist: string artist for title (cd with multiple artists returns Various Artists)
+>      title: string title name
+>      artist: string artist for title (if multiple artists returns Various Artists)
 >      format: string format of the title e.g CD
 >      countryCode: string countryCode of release e.g US (or Continent: XE for Europe, XW for WorldWide)
 >      date: string date of release (can be year, month or day) e.g 1988, 1988-10-01, 1988-10
