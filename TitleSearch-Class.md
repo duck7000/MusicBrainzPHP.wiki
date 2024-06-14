@@ -46,22 +46,22 @@ if only barcode is provide title and artist are ignored<br>
 
 ### Results in array output
 
-Array<br>
- (<br>
-     [0] => Array<br>
-         (<br>
-             [id] => 5a6e693a-5c38-41d3-a9aa-cd1951a61b1c<br>
-             [title] => Who Made Who<br>
-             [artist] => AC/DC<br>
-             [format] => CD<br>
-             [countryCode] => US<br>
-             [date] => 1986-05-20<br>
-             [label] =><br>
-             [catalogNumber] => Array<br>
-                 (<br>
-                 )<br>
-             [barcode] =><br>
-             [type] => Album<br>
-             [status] => Official<br>
-         )<br>
- )<br>
+> Array<br>
+>  (<br>
+>      [0] => Array<br>
+>          (<br>
+>              [id] => 5a6e693a-5c38-41d3-a9aa-cd1951a61b1c<br>
+>              [title] => Who Made Who<br>
+>              [artist] => AC/DC<br>
+>              [format] => CD<br>
+>              [countryCode] => US<br>
+>              [date] => 1986-05-20<br>
+>              [label] =><br>
+>              [catalogNumber] => Array<br>
+>                  (<br>
+>                  )<br>
+>              [barcode] =><br>
+>              [type] => Album<br>
+>              [status] => Official<br>
+>          )<br>
+>  )<br>
