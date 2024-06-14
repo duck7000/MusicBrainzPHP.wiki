@@ -6,6 +6,11 @@ If only barcode is provide title and artist are ignored<br>
 
 ### Calling the class
 
+search($title, $artist, $barcode)<br>
+@parameter $title  input search title text<br>
+@parameter $artist input search artist text<br>
+@parameter $title  input search barcode numbers<br>
+
 `$music = new \Music\TitleSearch();`<br>
 `$results = $music->search("who made who", "AC/DC", ""); // title and artist`<br>
 `$results = $music->search("", "AC/DC", ""); // artist only`<br>
