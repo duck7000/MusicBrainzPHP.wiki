@@ -16,17 +16,17 @@ if only barcode is provide title and artist are ignored<br>
 * $titleSearchAmount: 25 (this limits the search results), default: 25 , range:1-100 1 and 100 included<br>
 * $titleSearchFormat: CD (this searches only on this format) Default: CD, insensitive to case, spaces, and separators<br>
 *    Possible format types:<br>
-*      CD
-*      Vinyl
-*      7" Vinyl
-*      10" Vinyl
-*      12" Vinyl
-*      Cassette
-*      SACD
-*      DVD
-*      Other
-*      Blu-ray
-*      miniDisc
+>       CD
+>       Vinyl
+>       7" Vinyl
+>       10" Vinyl
+>       12" Vinyl
+>       Cassette
+>       SACD
+>       DVD
+>       Other
+>       Blu-ray
+>       miniDisc
 
 ### Results
 
