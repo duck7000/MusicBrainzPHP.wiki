@@ -46,8 +46,8 @@ if only barcode is provide title and artist are ignored<br>
 
 ### Results in array output
 
-> Array<br>
->  (<br>
+> Array
+>  (
 >      [0] => Array<br>
 >          (<br>
 >              [id] => 5a6e693a-5c38-41d3-a9aa-cd1951a61b1c<br>
