@@ -46,7 +46,7 @@ if only barcode is provide title and artist are ignored<br>
 
 ### Results in array output
 
-`Array
+Array
 (
     [0] => Array
         (
@@ -64,4 +64,4 @@ if only barcode is provide title and artist are ignored<br>
             [type] => Album
             [status] => Official
         )
-)`
+)
