@@ -2,7 +2,7 @@
 You can use this class to search on musicBrainz API<br>
 Search on title, artist or barcode<br>
 Title and Artist can be combined or used single<br>
-if only barcode is provide title and artist are ignored<br>
+If only barcode is provide title and artist are ignored<br>
 
 ### Calling the class
 
@@ -34,7 +34,7 @@ if only barcode is provide title and artist are ignored<br>
      array[]
 >      [id]            (string) title id
 >      [title]         (string) title name
->      [artist]        (string) artist for title (if multiple artists returns Various Artists)
+>      [artist]        (string) artist for title (multiple artists returns Various Artists)
 >      [format]        (string) format of the title e.g CD
 >      [countryCode]   (string) countryCode of release e.g US (or Continent: XE for Europe, XW for WorldWide)
 >      [date]          (string) date of release (can be year, month or day) e.g 1988, 1988-10-01, 1988-10
