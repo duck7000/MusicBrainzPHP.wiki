@@ -32,14 +32,14 @@ if only barcode is provide title and artist are ignored<br>
 
 @return Title[] array of Titles<br>
      array[]
->      [id]: string title id
->      title: string title name
->      artist: string artist for title (if multiple artists returns Various Artists)
->      format: string format of the title e.g CD
->      countryCode: string countryCode of release e.g US (or Continent: XE for Europe, XW for WorldWide)
->      date: string date of release (can be year, month or day) e.g 1988, 1988-10-01, 1988-10
->      label: array() all labels of this title
->      catalogNumber: string catalognumber found on the cover for this title
->      barcode: string barcode found on the back cover for this title
->      type: string type of this title e.g Album
->      status: string status of this title e.g original or bootleg
+>      [id]            (string) title id
+>      [title]         (string) title name
+>      [artist]        (string) artist for title (if multiple artists returns Various Artists)
+>      [format]        (string) format of the title e.g CD
+>      [countryCode]   (string) countryCode of release e.g US (or Continent: XE for Europe, XW for WorldWide)
+>      [date]          (string) date of release (can be year, month or day) e.g 1988, 1988-10-01, 1988-10
+>      [label]         (string) first label of this title
+>      [catalogNumber] (string) catalognumber found on the cover for this title
+>      [barcode]       (string) barcode found on the back cover for this title
+>      [type]          (string) type of this title e.g Album
+>      [status]        (string) status of this title e.g original or bootleg
