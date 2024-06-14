@@ -32,7 +32,7 @@ if only barcode is provide title and artist are ignored<br>
 
 @return Title[] array of Titles<br>
      array[]
-> >    id: string title id
+>      id: string title id
 >      title: string title
 >      artist: string artist for title (cd with multiple artists returns Various Artists)
 >      format: string format of the title e.g CD
