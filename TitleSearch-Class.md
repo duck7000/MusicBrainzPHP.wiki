@@ -2,7 +2,7 @@
 You can use this class to search on musicBrainz API<br>
 Search on title, artist or barcode<br>
 Title and Artist can be combined or used single<br>
-If only barcode is provide title and artist are ignored<br>
+If only barcode is provided title and artist are ignored<br>
 
 ### Calling the class
 
