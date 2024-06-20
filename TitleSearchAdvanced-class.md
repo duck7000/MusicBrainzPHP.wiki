@@ -12,10 +12,8 @@ releaseGroupReleases()<br>
 ### searchArtist
 `searchArtist($artistName);`<br>
 `@parameter $artistName input search artist text`<br>
-`$results = $music->searchArtist("AC/DC");`<br><br>
-
-Results
-@return Artist[] array of Artists<br>
+`$results = $music->searchArtist("AC/DC");`<br>
+`@return Artist[] array of Artists`<br>
      array[]
 >      [id]          (string) Artist id
 >      [name]        (string) Artist name
