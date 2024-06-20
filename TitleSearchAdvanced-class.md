@@ -14,7 +14,6 @@ releaseGroupReleases()<br>
 `@parameter $artistName input search artist text`<br>
 `$results = $music->searchArtist("AC/DC");`<br>
 `@return Artist[] array of Artists`<br>
-     array[]
 >      [id]          (string) Artist id
 >      [name]        (string) Artist name
 >      [area]        (string) Area Like Australia
