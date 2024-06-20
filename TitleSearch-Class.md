@@ -17,7 +17,7 @@ search($title, $artist, $barcode)<br>
 `$results = $music->search("who made who", "", ""); // title only`<br>
 `$results = $music->search("", "", "724383065820"); // barcode, artist and title are ignored`<br>
 
-### Config Options:
+### Config Options
 * $titleSearchAmount: 25 (this limits the search results), default: 25 , range:1-100 (1 and 100 included)<br>
 * $titleSearchFormat: CD (this searches only on this format) Default: CD, (insensitive to case, spaces, and separators)<br>
 *    Possible format types:<br>
