@@ -1,7 +1,7 @@
 ### Description of the working
-You can use this class to do advanced searches on musicBrainz API<br>
+You can use this class to do advanced searches on musicBrainz API<br><br>
 There are a few methods:<br>
-searchArtist()<br>
+searchArtist() (not the same as search from TitleSearch, results are different)<br>
 fetchReleaseGroups()<br>
 releaseGroupReleases()<br>
 
@@ -12,11 +12,10 @@ releaseGroupReleases()<br>
 ### searchArtist
 `searchArtist($artistName);`<br>
 `@parameter $artistName input search artist text`<br>
-`$results = $music->searchArtist("AC/DC");`<br>
+`$results = $music->searchArtist("AC/DC");`<br><br>
 
-### Results
-
-@return Title[] array of Titles<br>
+Results
+@return Artist[] array of Artists<br>
      array[]
 >      [id]          (string) Artist id
 >      [name]        (string) Artist name
