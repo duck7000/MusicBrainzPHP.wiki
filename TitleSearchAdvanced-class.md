@@ -10,6 +10,7 @@ releaseGroupReleases()<br>
 `$music = new \Music\TitleSearchAdvanced();`<br>
 
 ### searchArtist
+Search only specific in artist category/entity of musicBrainz<br>
 `searchArtist($artistName);`<br>
 `@parameter $artistName input search artist text`<br>
 `$results = $music->searchArtist("AC/DC");`<br>
