@@ -10,7 +10,7 @@ releaseGroupReleases()<br>
 `$music = new \Music\TitleSearchAdvanced();`<br>
 
 ### searchArtist
-Search only specific in artist category/entity of musicBrainz<br>
+Search only specific in artist entity of musicBrainz<br>
 `searchArtist($artistName);`<br>
 `@parameter $artistName input search artist text`<br>
 `$results = $music->searchArtist("AC/DC");`<br>
@@ -22,7 +22,7 @@ Search only specific in artist category/entity of musicBrainz<br>
 >      [type]        (string) type like group or person
 
 ### fetchReleaseGroups
-Search for all release groups from a specific artist ID<br>
+Search for all release groups for a specific artist ID<br>
 `fetchReleaseGroups($artistId, $type);`<br>
 `@parameter string $artistId input artist ID found with searchArtist()`<br>
 `@parameter string $type Include only this type in search, exclude all others, Default: discography`<br>
