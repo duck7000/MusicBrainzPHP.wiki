@@ -20,3 +20,22 @@ Search only specific in artist category/entity of musicBrainz<br>
 >      [area]        (string) Area Like Australia
 >      [description] (string) short description of this Artist or Group
 >      [type]        (string) type like group or person
+
+### fetchReleaseGroups
+Search for all release groups from a specific artist ID<br>
+`fetchReleaseGroups($artistId, $type);`<br>
+`@parameter string $artistId input artist ID found with searchArtist()`<br>
+`@parameter string $type Include only this type in search, exclude all others, Default: discography`<br>
+`Possible types for $type:`<br>
+>      album (only albums with strictly primarytype album are included, excluding all others)<br>
+>      discography (only offical, EP and musicBrainz website defaults are included, excluding all others)<br>
+>      all (all types are included, returns all available releaseGroups)<br>
+`$results = $music->fetchReleaseGroups("66c662b6-6e2f-4930-8610-912e24c63ed1", "album");`<br>
+`@return releaseGroups[] array of release groups`<br>
+>      [id]                  (string) release group ID
+>      [title]               (string) release group title
+>      [artist]              (string) release group Artist name/group
+>      [date]                (string) release date of this release group
+>      [totalReleasesCount]  (int) total release group count
+>      [primaryType]         (string) primary type like album
+>      [secondaryType]       (array) secondary type like live
