@@ -40,3 +40,23 @@ Results array is sorted on release date, oldest first<br>
 >      [totalReleasesCount]  (int) total release group count
 >      [primaryType]         (string) primary type like album
 >      [secondaryType]       (array) secondary type like live
+
+### releaseGroupReleases
+Search for all releases from a specific release group ID<br>
+Results array is sorted on release date, oldest first<br>
+`fetchReleaseGroups($relGroupId);`<br>
+`@parameter string $relGroupId input release group ID found with fetchReleaseGroups()`<br>
+`$results = $music->releaseGroupReleases("2b81e645-4586-4456-843a-9bc19a217470");`<br>
+`@return releaseGroupReleases[] array of release group releases`<br>
+>      [id]            (string) release ID
+>      [title]         (string) release title
+>      [artist]        (string) release Artist name/group
+>      [date]          (string) release date of this release
+>      [status]        (string) status of this release like official
+>      [barcode]       (int) barcode found on back cover
+>      [countryCode]   (string) countryCode of release e.g US (or Continent: XE for Europe, XW for WorldWide)
+>      [labels]        (array) all labels this release is released on
+>            [name] => Albert Productions
+>            [id] => ff70518a-f935-4b34-9f04-c099c644554b
+>            [catalog] => APLP-009
+>      [media]         (array) secondary type like live
