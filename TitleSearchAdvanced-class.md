@@ -23,6 +23,7 @@ Search only specific in artist entity of musicBrainz<br>
 
 ### fetchReleaseGroups
 Search for all release groups for a specific artist ID<br>
+Results array is sorted on release date, oldest first<br>
 `fetchReleaseGroups($artistId, $type);`<br>
 `@parameter string $artistId input artist ID found with searchArtist()`<br>
 `@parameter string $type Include only this type in search, exclude all others, Default: discography`<br>
