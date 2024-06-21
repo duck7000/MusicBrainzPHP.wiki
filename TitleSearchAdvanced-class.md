@@ -27,9 +27,9 @@ Search for all release groups for a specific artist ID<br>
 `@parameter string $artistId input artist ID found with searchArtist()`<br>
 `@parameter string $type Include only this type in search, exclude all others, Default: discography`<br>
 `Possible types for $type:`<br>
->      album (only albums with strictly primarytype album are included, excluding all others)<br>
->      discography (only offical, EP and musicBrainz website defaults are included, excluding all others)<br>
->      all (all types are included, returns all available releaseGroups)<br>
+>      album (only albums with strictly primarytype album are included, excluding all others)
+>      discography (only offical, EP and musicBrainz website defaults are included, excluding all others)
+>      all (all types are included, returns all available releaseGroups)
 `$results = $music->fetchReleaseGroups("66c662b6-6e2f-4930-8610-912e24c63ed1", "album");`<br>
 `@return releaseGroups[] array of release groups`<br>
 >      [id]                  (string) release group ID
