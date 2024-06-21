@@ -11,6 +11,9 @@ releaseGroupReleases()<br>
 
 ### searchArtist
 Search only specific in artist entity of musicBrainz<br>
+Search results are limited to 25<br>
+Paging is used if more than 100 results, this will take some time as there is  1 second pause between each request<br>
+This has to do with musicBrainz API restrictions of 1 request per second<br>
 `searchArtist($artistName);`<br>
 `@parameter $artistName input search artist text`<br>
 `$results = $music->searchArtist("AC/DC");`<br>
