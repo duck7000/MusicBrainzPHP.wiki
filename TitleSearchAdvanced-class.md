@@ -27,7 +27,7 @@ Results array is sorted on release date, oldest first<br>
 `fetchReleaseGroups($artistId, $type);`<br>
 `@parameter string $artistId input artist ID found with searchArtist()`<br>
 `@parameter string $type Include only this type in search, exclude all others, Default: discography`<br>
-`Possible types for $type:`<br>
+`Possible values for $type:`<br>
 >      album (only albums with strictly primarytype album are included, excluding all others)
 >      discography (only offical, EP and musicBrainz website defaults are included, excluding all others)
 >      all (all types are included, returns all available releaseGroups)
