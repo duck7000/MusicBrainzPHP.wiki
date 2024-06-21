@@ -56,7 +56,9 @@ Results array is sorted on release date, oldest first<br>
 >      [barcode]       (int) barcode found on back cover
 >      [countryCode]   (string) countryCode of release e.g US (or Continent: XE for Europe, XW for WorldWide)
 >      [labels]        (array) all labels this release is released on
->            [name] => Albert Productions
->            [id] => ff70518a-f935-4b34-9f04-c099c644554b
->            [catalog] => APLP-009
->      [media]         (array) secondary type like live
+>            [name] =>    (string) Label name
+>            [id] =>      (string) Label ID
+>            [catalog] => (string) Label catalog number
+>      [media]         (array) media info like format and track count
+>              [format] =>     (string) Format of this release like CD or vinyl
+>              [trackCount] => (int) total track count of this release
