@@ -46,6 +46,7 @@ This has to do with musicBrainz API restrictions of 1 request per second<br>
 
 ### releaseGroupReleases
 Search for all releases from a specific release group ID<br>
+Search results are limited to 100 (if that is not enough let me know as paging is required)<br>
 Results array is sorted on release date, oldest first<br>
 `fetchReleaseGroups($relGroupId);`<br>
 `@parameter string $relGroupId input release group ID found with fetchReleaseGroups()`<br>
