@@ -10,19 +10,21 @@ This will fetch all data from a specific release ID<br>
 It has no parameters as the class itself is called with a release ID<br>
 @return Data[] array of all available data from this release ID<br>
      array[]
->      [id]             (string) release id
->      [title]          (string) release name
->      [artist]         (array)  release artist(s) or group name
+>      [id]                 (string) release id
+>      [title]              (string) release name
+>      [artist]             (array)  release artist(s) or group name
 >             [name] => (string) Artist or group name
 >             [id] =>   (string) Artist or group ID
->      [year]           (int)    release year
->      [date]           (string) date of release (can be year, month or day) e.g 1988, 1988-10-01, 1988-10
->      [country]        (string) country name of release e.g United States (or Continent: Europe, World Wide)
->      [length]         (int)    Total play length in seconds
->      [barcode]        (int)    barcode found on the back cover for this release
->      [annotation]     (string) extended text, or short description
->      [disambiguation] (string) usually price codes
->      [status]         (string) status of this release e.g original or bootleg
->      [packaging]      (string) like jewelcase
->      [type]           (string) like album or ep
->      [genres]         (array)  All genres for this release in indexed array
+>      [year]               (int)    release year
+>      [date]               (string) date of release (can be year, month or day) e.g 1988, 1988-10-01, 1988-10
+>      [country]            (string) country name of release e.g United States (or Continent: Europe, World Wide)
+>      [length]             (int)    Total play length in seconds
+>      [barcode]            (int)    barcode found on the back cover for this release
+>      [annotation]         (string) extended text, or short description
+>      [disambiguation]     (string) usually price codes
+>      [status]             (string) status of this release e.g original or bootleg
+>      [packaging]          (string) like jewelcase
+>      [type]               (string) like album or ep
+>      [genres]             (array)  All genres for this release in indexed array
+>      [releaseGroupGenres] (array)  All release group genres for this release in indexed array
+>      [tags]               (array)  All tags for this release in indexed array
