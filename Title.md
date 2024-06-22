@@ -23,8 +23,14 @@ It has no parameters as the class itself is called with a release ID<br>
 >      [annotation]         (string) extended text, or short description
 >      [disambiguation]     (string) usually price codes
 >      [status]             (string) status of this release e.g original or bootleg
->      [packaging]          (string) like jewelcase
->      [type]               (string) like album or ep
+>      [packaging]          (string) like jewel case
+>      [type]               (string) like album or EP
 >      [genres]             (array)  All genres for this release in indexed array
 >      [releaseGroupGenres] (array)  All release group genres for this release in indexed array
 >      [tags]               (array)  All tags for this release in indexed array
+>      [labels]             (array)  All labels this release is released on
+>             [name] =>     (string) label name
+>             [id] =>       (string) label ID
+>             [type] =>     (string) label type like Imprint
+>             [code] =>     (string) label code
+>             [catalog] =>  (string) label catalog number
