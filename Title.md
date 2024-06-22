@@ -44,3 +44,16 @@ It has no parameters as the class itself is called with a release ID<br>
 >                    [artistId] => (string) track Artist ID
 >                    [artist] =>   (string) track Artist name
 >                    [length] =>   (int) track play length in seconds
+>      [relations]          (array)  release relations like artists, composers and urls
+>             [artist] =>   (array)  Artist info like composer or instrument players
+>                    [type] =>       (string)  like instrument
+>                    [begin] =>      (string)  begin date
+>                    [end] =>        (string)  end date
+>                    [artist] =>     (array)   artist personal info
+>                           [name] =>           (string) Artist name
+>                           [id] =>             (string) Artist ID
+>                           [disambiguation] => (string) short description
+>                    [attributes] => (array)   Additional info in indexed array
+>             [url] =>      (array)  external urls like Amazon or discogs
+>                    [type] =>  (string) mostly name of the url
+>                    [url] =>   (int) url link
