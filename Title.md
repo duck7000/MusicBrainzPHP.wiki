@@ -8,6 +8,7 @@ Call the class with the release ID (mbid)
 ### fetchData
 This will fetch all data from a specific release ID<br>
 It has no parameters as the class itself is called with a release ID<br>
+`$results = $music->fetchData();`<br>
 @return Data[] array of all available data from this release ID<br>
      array[]
 >      [id]                 (string) release id
