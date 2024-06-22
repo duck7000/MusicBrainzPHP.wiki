@@ -34,3 +34,12 @@ It has no parameters as the class itself is called with a release ID<br>
 >             [type] =>     (string) label type like Imprint
 >             [code] =>     (string) label code
 >             [catalog] =>  (string) label catalog number
+>      [media]              (array)  release format and tracks
+>             [format] =>   (string) format like cd or vinyl
+>             [tracks] =>   (array)  tracks
+>                    [id] =>       (string) track ID
+>                    [number] =>   (int) track number
+>                    [title] =>    (string) track title
+>                    [artistId] => (string) track Artist ID
+>                    [artist] =>   (string) track Artist name
+>                    [length] =>   (int) track play length in seconds
