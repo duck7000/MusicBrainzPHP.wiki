@@ -26,6 +26,7 @@ It has no parameters as the class itself is called with a release ID<br>
 >      [status]             (string) status of this release e.g original or bootleg
 >      [packaging]          (string) like jewel case
 >      [type]               (string) like album or EP
+>      [releaseGroupId]     (string) c9673ff0-15b5-394d-a5ec-3d2a27dfce83
 >      [genres]             (array)  All genres for this release in indexed array
 >      [releaseGroupGenres] (array)  All release group genres for this release in indexed array
 >      [tags]               (array)  All tags for this release in indexed array
