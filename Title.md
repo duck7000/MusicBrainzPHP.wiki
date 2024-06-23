@@ -43,8 +43,10 @@ CoverArt image urls will be re directed!<br>
 >                    [id] =>       (string) track ID
 >                    [number] =>   (int) track number
 >                    [title] =>    (string) track title
->                    [artistId] => (string) track Artist ID
->                    [artist] =>   (string) track Artist name
+>                    [artist] => Array
+>                          [name] =>        (string) Artist name
+>                          [id] =>          (string) Artist ID
+>                          [joinphrase] =>  (string) Featuring another artist
 >                    [length] =>   (int) track play length in seconds
 >      [relations]          (array)  release relations like artists, composers and urls
 >             [artist] =>   (array)  Artist info like composer or instrument players
