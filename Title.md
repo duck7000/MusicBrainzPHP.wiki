@@ -58,3 +58,12 @@ It has no parameters as the class itself is called with a release ID<br>
 >             [url] =>      (array)  external urls like Amazon or discogs
 >                    [type] =>  (string) mostly name of the url
 >                    [url] =>   (int) url link
+>      [coverArt]          (array)  coverArt urls for front and back cover
+>             [front] =>     (array)  Front coverArt
+>                    [id] =>           (string)  ID
+>                    [originalUrl] =>  (string)  Untouched image url
+>                    [thumbUrl] =>     (string)  thumb image url 250px
+>             [back] =>      (array)  Back coverArt
+>                    [id] =>           (string)  ID
+>                    [originalUrl] =>  (string)  Untouched image url
+>                    [thumbUrl] =>     (string)  thumb image url 250px
