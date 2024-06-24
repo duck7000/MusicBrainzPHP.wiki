@@ -66,7 +66,9 @@ CoverArt image urls will be re directed!<br>
 >                    [id] =>           (string)  ID
 >                    [originalUrl] =>  (string)  Untouched image url
 >                    [thumbUrl] =>     (string)  thumb image url 250px
+>                    [mediumUrl] =>    (string)  medium image url 500px
 >             [back] =>      (array)  Back coverArt
 >                    [id] =>           (string)  ID
 >                    [originalUrl] =>  (string)  Untouched image url
 >                    [thumbUrl] =>     (string)  thumb image url 250px
+>                    [mediumUrl] =>    (string)  medium image url 500px
