@@ -27,6 +27,7 @@ Search for all release groups for a specific artist ID<br>
 Results array is sorted on release date, oldest first<br>
 Paging is used if more than 100 results, this will take some time!<br>
 This has to do with musicBrainz API restrictions of 1 request per second<br>
+Results can be cached (set in config, see wiki)<br>
 `fetchReleaseGroups($artistId, $type);`<br>
 `@parameter string $artistId input artist ID found with searchArtist()`<br>
 `@parameter string $type Include only this type in search, exclude all others, Default: discography`<br>
@@ -48,6 +49,7 @@ This has to do with musicBrainz API restrictions of 1 request per second<br>
 Search for all releases from a specific release group ID<br>
 Search results are limited to 100 (if that is not enough let me know as paging is required)<br>
 Results array is sorted on release date, oldest first<br>
+Results can be cached (set in config, see wiki)<br>
 `fetchReleaseGroups($relGroupId);`<br>
 `@parameter string $relGroupId input release group ID found with fetchReleaseGroups()`<br>
 `$results = $music->releaseGroupReleases("2b81e645-4586-4456-843a-9bc19a217470");`<br>
