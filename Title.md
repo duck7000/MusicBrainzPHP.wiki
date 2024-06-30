@@ -38,6 +38,7 @@ CoverArt image urls will be re directed!<br>
 >             [code] =>     (string) label code
 >             [catalog] =>  (string) label catalog number
 >      [media]              (array)  release format and tracks
+>             [mediumTitle] => live from atlantic studios
 >             [format] =>   (string) format like cd or vinyl
 >             [tracks] =>   (array)  tracks
 >                    [id] =>       (string) track ID
