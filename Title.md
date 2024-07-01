@@ -8,7 +8,7 @@ Call the class with the release ID (mbid)
 ### fetchData
 This will fetch all data from a specific release ID<br>
 It has no parameters as the class itself is called with a release ID<br>
-CoverArt image urls will be re directed!<br>
+Cover Art image urls will be re directed!<br>
 `$results = $music->fetchData();`<br>
 @return Data[] array of all available data from this release ID<br>
      array[]
@@ -62,7 +62,18 @@ CoverArt image urls will be re directed!<br>
 >             [url] =>      (array)  external urls like Amazon or discogs
 >                    [type] =>  (string) mostly name of the url
 >                    [url] =>   (int) url link
->      [coverArt]          (array)  coverArt urls for front and back cover
+>      [coverArt]          (array)  cover art urls for front and back cover
+>             [front] =>     (array)  Front coverArt
+>                    [id] =>           (string)  ID
+>                    [originalUrl] =>  (string)  Untouched image url
+>                    [thumbUrl] =>     (string)  thumb image url 250px
+>                    [mediumUrl] =>    (string)  medium image url 500px
+>             [back] =>      (array)  Back coverArt
+>                    [id] =>           (string)  ID
+>                    [originalUrl] =>  (string)  Untouched image url
+>                    [thumbUrl] =>     (string)  thumb image url 250px
+>                    [mediumUrl] =>    (string)  medium image url 500px
+>      [releaseGroupcoverArt]          (array)  release group cover art urls for front and back cover
 >             [front] =>     (array)  Front coverArt
 >                    [id] =>           (string)  ID
 >                    [originalUrl] =>  (string)  Untouched image url
