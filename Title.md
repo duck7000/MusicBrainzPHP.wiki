@@ -2,7 +2,7 @@
 You can use this class to fetch all data from a musicBrainz release<br>
 
 ### Calling the class
-Call the class with the release ID (mbid)
+Call the class with a release ID (mbid)
 `$music = new \Music\Title("649808bf-d4de-3717-80d1-ea016f7bb278");`<br>
 
 ### fetchData
