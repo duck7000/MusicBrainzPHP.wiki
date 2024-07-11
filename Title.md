@@ -26,7 +26,8 @@ Cover Art image urls will be re directed!<br>
 >      [disambiguation]     (string) usually price codes
 >      [status]             (string) status of this release e.g original or bootleg
 >      [packaging]          (string) like jewel case
->      [type]               (string) like album or EP
+>      [primaryType]        (string) like album or EP
+>      [secondaryTypes]     (array)  secondary album type(s)
 >      [releaseGroupId]     (string) c9673ff0-15b5-394d-a5ec-3d2a27dfce83
 >      [genres]             (array)  All genres for this release in indexed array
 >      [releaseGroupGenres] (array)  All release group genres for this release in indexed array
