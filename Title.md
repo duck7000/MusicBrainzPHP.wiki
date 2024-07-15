@@ -85,3 +85,22 @@ Cover Art image urls will be re directed!<br>
 >                    [originalUrl] =>  (string)  Untouched image url
 >                    [thumbUrl] =>     (string)  thumb image url 250px
 >                    [mediumUrl] =>    (string)  medium image url 500px
+
+### fetchArtistBio
+This will fetch all biography info from an artist/group<br>
+@param string $artistId Artist id (for example found with the search method)<br>
+`$results = $music->fetchArtistBio("66c662b6-6e2f-4930-8610-912e24c63ed1");`<br>
+@return Data[] array of all available data from this artist or group<br>
+     array
+>      [name]             (string) Artist or group name
+>      [id]               (string) Artist or group Id
+>      [type]             (string) Artist or group type e.g person or group
+>      [gender]           (string) Artist gender
+>      [country]          (string) Artist or group country
+>      [disambiguation]   (string) Artist or group description
+>      [lifespan]         (array)  Artist or group life span
+>             [begin] =>     (string) Artist or group begin date
+>             [end] =>       (string) Artist or group end date
+>             [ended] =>     (boolean) True indicates if the group or artist is ended/died
+>      [beginArea]        (string)  Artist or group begin area
+>      [endArea]          (string)  Artist or group end area
