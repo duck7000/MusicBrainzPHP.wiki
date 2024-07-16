@@ -104,3 +104,5 @@ This will fetch all biography info from an artist/group<br>
 >             [ended] =>     (boolean) True indicates if the group or artist is ended/died
 >      [beginArea]        (string)  Artist or group begin area
 >      [endArea]          (string)  Artist or group end area
+>      [beginAreaId]        (string)  Artist or group begin area
+>      [endAreaId]          (string)  Artist or group end area
