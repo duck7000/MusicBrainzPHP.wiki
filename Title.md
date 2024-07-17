@@ -99,10 +99,18 @@ This will fetch all biography info from an artist/group<br>
 >      [country]          (string) Artist or group country
 >      [disambiguation]   (string) Artist or group description
 >      [lifespan]         (array)  Artist or group life span
->             [begin] =>     (string) Artist or group begin date
->             [end] =>       (string) Artist or group end date
->             [ended] =>     (boolean) True indicates if the group or artist is ended/died
->      [beginArea]        (string)  Artist or group begin area
->      [endArea]          (string)  Artist or group end area
->      [beginAreaId]        (string)  Artist or group begin area
->      [endAreaId]          (string)  Artist or group end area
+>             [begin]     (string) Artist or group begin date
+>             [end]       (string) Artist or group end date
+>             [ended]     (boolean) True indicates if the group or artist is ended/died
+>      [areaBegin] (array) Begin area of this artist 
+>             [id]   (string) area id
+>             [city] (string) city
+>             [type] (string) 
+>      [areaEnd] (array) End area of this artist
+>             [id]   (string) area id
+>             [city] (string) city
+>             [type] (string) 
+>      [areaRelation] (array) Area relations
+>             [id]   (string) area id
+>             [name] (string) area name
+>             [type] (string) like Subdivision or state
