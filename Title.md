@@ -18,7 +18,8 @@ Cover Art image urls will be re directed!<br>
 >             [name] => (string) Artist or group name
 >             [id] =>   (string) Artist or group ID
 >      [year]               (int)    release year
->      [date]               (string) date of release (can be year, month or day) e.g 1988, 1988-10-01, 1988-10
+>      [date]               (string) date of this specific release (can be year, month or day) e.g 1988, 1988-10-01, 1988-10
+>      [firstReleaseDate]   (string) release group first release date
 >      [country]            (string) country name of release e.g United States (or Continent: Europe, World Wide)
 >      [length]             (int)    Total play length in seconds
 >      [barcode]            (int)    barcode found on the back cover for this release
@@ -109,8 +110,4 @@ This will fetch all biography info from an artist/group<br>
 >      [areaEnd] (array) End area of this artist
 >             [id]   (string) area id
 >             [city] (string) city
->             [type] (string) 
->      [areaRelation] (array) Area relations
->             [id]   (string) area id
->             [name] (string) area name
->             [type] (string) like Subdivision or state
+>             [type] (string)
