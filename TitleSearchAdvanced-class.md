@@ -45,6 +45,17 @@ Results can be cached (set in config, see wiki)<br>
 >      [primaryType]         (string) primary type like album
 >      [secondaryType]       (array) secondary type like live
 
+### fetchReleaseGroupsVarious
+Search for all Various Artists releasegroups of specific artistId<br>
+Results array is sorted on release date, oldest first<br>
+`fetchReleaseGroupsVarious($artistId);`<br>
+`@parameter string $artistId input artist ID found with searchArtist()`<br>
+`$results = $music->fetchReleaseGroupsVarious("66c662b6-6e2f-4930-8610-912e24c63ed1");`<br>
+`@return releaseGroups[] array of release groups`<br>
+>      [id]                  (string) release group ID
+>      [title]               (string) release group title
+>      [date]                (string) release date of this release group
+
 ### releaseGroupReleases
 Search for all releases from a specific release group ID<br>
 Search results are limited to 100 (if that is not enough let me know as paging is required)<br>
