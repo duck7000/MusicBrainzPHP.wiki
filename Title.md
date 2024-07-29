@@ -112,3 +112,9 @@ This will fetch all biography info from an artist/group<br>
 >             [id]   (string) area id
 >             [city] (string) city
 >             [type] (string)
+>      [aliases] => array
+>             [name]   (string) Alias name
+>             [type]   (string) Alias hint/type
+>             [begin]  (string) Alias begin date
+>             [end]    (string) Alias end date
+>             [locale] (string) Alias locale country code
