@@ -1,5 +1,7 @@
 ### Description of the working
 You can use this class to fetch cover art urls from a musicBrainz release or release group ID<br>
+This class is included in Title class fetchData() so it will return image urls as well<br>
+It can also be used as stand alone class to fetch only cover image urls<br>
 
 ### Calling the class
 `$music = new \Music\Cover();`<br>
