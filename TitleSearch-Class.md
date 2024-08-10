@@ -22,13 +22,21 @@ search($title, $artist, $barcode)<br>
 * $titleSearchFormat: CD (this searches only on this format) Default: CD, (insensitive to case, spaces, and separators)<br>
 *    Possible format values:<br>
 >       CD
+>       Digital Media
 >       Vinyl
+>       7\"%2BVinyl (7 Inch Vinyl)
+>       10\"%2BVinyl (10 Inch Vinyl)
+>       12\"%2BVinyl (12 Inch Vinyl)
 >       Cassette
+>       CD-R
 >       SACD
 >       DVD
+>       Other
 >       Blu-ray
 >       miniDisc
->       Other
+>       DVD-Video
+>       DVD-Audio
+>       VHS
 
 ### Results
 
