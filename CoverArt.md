@@ -12,6 +12,7 @@ This will fetch cover urls from release or release group ID<br>
 @param $group (boolean) true: fetches release group urls, false: fetches release urls<br>
 Caching can be used, set cache to true in config<br>
 Cover Art image urls will be re directed!<br>
+Cover Art image urls are converted from http to https to prevent browser warnings<br>
 `$results = $music->fetchCoverArt($id, false);`<br>
 @return array (the array is the same for release and release group<br>
 >             [front] =>     (array)  Front coverArt
