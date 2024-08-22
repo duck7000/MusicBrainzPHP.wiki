@@ -48,6 +48,7 @@ Results can be cached (set in config, see wiki)<br>
 ### fetchReleaseGroupsVarious
 Search for all Various Artists releasegroups of specific artistId<br>
 Results array is sorted on release date, oldest first<br>
+At the moment max results is 100 as paging is not possible<br>
 `fetchReleaseGroupsVarious($artistId);`<br>
 `@parameter string $artistId input artist ID found with searchArtist()`<br>
 `$results = $music->fetchReleaseGroupsVarious("66c662b6-6e2f-4930-8610-912e24c63ed1");`<br>
