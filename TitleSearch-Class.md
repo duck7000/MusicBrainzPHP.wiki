@@ -42,14 +42,31 @@ search($title, $artist, $barcode)<br>
 
 @return Title[] array of Titles<br>
      array[]
->      [id]            (string) title id
->      [title]         (string) title name
->      [artist]        (string) artist for title (multiple artists returns Various Artists)
->      [format]        (string) format of the title e.g CD
->      [countryCode]   (string) countryCode of release e.g US (or Continent: XE for Europe, XW for WorldWide)
->      [date]          (string) date of release (can be year, month or day) e.g 1988, 1988-10-01, 1988-10
->      [label]         (string) first label of this title
->      [catalogNumber] (string) catalognumber found on the cover for this title
->      [barcode]       (string) barcode found on the back cover for this title
->      [type]          (string) type of this title e.g Album
->      [status]        (string) status of this title e.g original or bootleg
+>       [0] => Array
+>         (
+>             [id] => be888c7d-47a6-40e3-bea8-5bd8ac2bd339
+>             [title] => Past Present
+>             [artist] => Clannad
+>             [format] => CD
+>             [trackCount] => 16
+>             [countryCode] => XE
+>             [date] => 1989
+>             [label] => Array
+>                 (
+>                     [0] => Array
+>                         (
+>                             [id] => 1ca5ed29-e00b-4ea5-b817-0bcca0e04946
+>                             [name] => RCA
+>                         )
+>                 )
+>             [catalogNumber] => Array
+>                 (
+>                     [0] => 74321 28981 2
+>                 )
+>             [barcode] => 743212898125
+>             [primaryType] => Album
+>             [secondaryType] => Array
+>                 (
+>                     [0] => Compilation
+>                 )
+>             [status] => Official
