@@ -18,7 +18,7 @@ Cover Art image urls will be re directed!<br>
 >      [artist]             (array)  release artist(s) or group name
 >             [name] => (string) Artist or group name
 >             [id] =>   (string) Artist or group ID
->             [alias] => Array
+>             [alias] => Array (string)
 >                 [0] => AC DC
 >                 [1] => AC-DC
 >                 [2] => AC.DC
@@ -58,7 +58,7 @@ Cover Art image urls will be re directed!<br>
 >             [format] =>   (string) format like cd or vinyl
 >             [tracks] =>   (array)  tracks
 >                    [id] =>       (string) track ID
->                    [number] =>   (int) track number
+>                    [number] =>   (string) track number (for vinyl this can be A1 or A01)
 >                    [title] =>    (string) track title
 >                    [artist] => Array
 >                          [name] =>        (string) Artist name
