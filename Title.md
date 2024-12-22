@@ -18,6 +18,19 @@ Cover Art image urls will be re directed!<br>
 >      [artist]             (array)  release artist(s) or group name
 >             [name] => (string) Artist or group name
 >             [id] =>   (string) Artist or group ID
+>             [alias] => Array
+>                 [0] => AC DC
+>                 [1] => AC-DC
+>                 [2] => AC.DC
+>                 [3] => AC/DC
+>                 [4] => AC?DC
+>                 [5] => ACDC
+>                 [6] => AC\DC
+>                 [7] => AC|DC
+>                 [8] => AC⚡DC
+>                 [9] => AC⚡︎DC
+>                 [10] => Acca Dacca
+>                 [11] => Akka Dakka
 >      [year]               (int)    release year
 >      [date]               (string) date of this specific release e.g 1988, 1988-10-01, 1988-10
 >      [firstReleaseDate]   (string) release group first release date
