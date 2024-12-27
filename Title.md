@@ -65,6 +65,9 @@ Cover Art image urls will be re directed!<br>
 >                          [id] =>          (string) Artist ID
 >                          [joinphrase] =>  (string) Featuring another artist
 >                    [length] =>   (int) track play length in seconds
+>             [discids] => Array()
+>                 [0] => 8VcyV_HgVNgXje7IgY6NndMP8Tk-
+>                 [1] => GI8Gdv0JZhh9yZyvQMvrauUbz.I-
 >      [relations]          (array)  release relations like artists, composers and urls
 >             [artist] =>   (array)  Artist info like composer or instrument players
 >                    [type] =>       (string)  like instrument
