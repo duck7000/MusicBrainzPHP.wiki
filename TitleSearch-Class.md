@@ -1,12 +1,13 @@
 ### Description of the working
 You can use this class to search on musicBrainz API<br>
 Search on title, artist, barcode or discid<br>
+You can use this python script to get the discid: https://python-discid.readthedocs.io/en/latest/
 Title and Artist can be combined or used single<br>
-If only barcode or discid is provided title and artist are ignored<br>
+If only barcode or discid is provided all other paramters are ignored<br>
 
 ### Calling the class
 
-search($title, $artist, $barcode)<br>
+search($title, $artist, $barcode, discid)<br>
 @parameter $title  input search title text<br>
 @parameter $artist input search artist text<br>
 @parameter $title  input search barcode numbers<br>
