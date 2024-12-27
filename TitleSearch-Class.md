@@ -1,8 +1,8 @@
 ### Description of the working
 You can use this class to search on musicBrainz API<br>
-Search on title, artist or barcode<br>
+Search on title, artist, barcode or discid<br>
 Title and Artist can be combined or used single<br>
-If only barcode is provided title and artist are ignored<br>
+If only barcode or discid is provided title and artist are ignored<br>
 
 ### Calling the class
 
@@ -10,12 +10,14 @@ search($title, $artist, $barcode)<br>
 @parameter $title  input search title text<br>
 @parameter $artist input search artist text<br>
 @parameter $title  input search barcode numbers<br>
+@param $discid input discid from disc<br>
 
 `$music = new \Music\TitleSearch();`<br>
-`$results = $music->search("who made who", "AC/DC", ""); // title and artist`<br>
-`$results = $music->search("", "AC/DC", ""); // artist only`<br>
-`$results = $music->search("who made who", "", ""); // title only`<br>
-`$results = $music->search("", "", "724383065820"); // barcode, artist and title are ignored`<br>
+`$results = $music->search("who made who", "AC/DC", "", ""); // title and artist`<br>
+`$results = $music->search("", "AC/DC", "", ""); // artist only`<br>
+`$results = $music->search("who made who", "", "", ""); // title only`<br>
+`$results = $music->search("", "", "724383065820", ""); // barcode, artist, title and discid are ignored`<br>
+`$results = $music->search("", "", "", "_Cd7d.1o6UmUZuuT9hwBXBS91KM-"); // discid, artist, title and barcode are ignored`<br>
 
 ### Config Options
 * $titleSearchAmount: 25 (this limits the search results), default: 25 , range:1-100 (1 and 100 included)<br>
@@ -44,13 +46,13 @@ search($title, $artist, $barcode)<br>
      array[]
 >       [0] => Array
 >         (
->             [id] => be888c7d-47a6-40e3-bea8-5bd8ac2bd339
->             [title] => Past Present
->             [artist] => Clannad
->             [format] => CD
->             [trackCount] => 16
->             [countryCode] => XE
->             [date] => 1989
+>             [id] => (string) be888c7d-47a6-40e3-bea8-5bd8ac2bd339
+>             [title] => (string) Past Present
+>             [artist] => (string) Clannad
+>             [format] => (string) CD
+>             [trackCount] => (int)16
+>             [countryCode] => (string) XE
+>             [date] => (string) 1989
 >             [label] => Array
 >                 (
 >                     [0] => Array
@@ -63,8 +65,8 @@ search($title, $artist, $barcode)<br>
 >                 (
 >                     [0] => 74321 28981 2
 >                 )
->             [barcode] => 743212898125
->             [primaryType] => Album
+>             [barcode] => (string) 743212898125
+>             [primaryType] => (string) Album
 >             [secondaryType] => Array
 >                 (
 >                     [0] => Compilation
