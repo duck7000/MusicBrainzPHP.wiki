@@ -1,9 +1,9 @@
 ### Description of the working
 You can use this class to search on musicBrainz API<br>
-Search on title, artist, barcode or discid<br>
+Search on title, artist, barcode, discid or catno (catalog number)<br>
 You can use this python script to get the discid: https://python-discid.readthedocs.io/en/latest/
 Title and Artist can be combined or used single<br>
-If only barcode or discid is provided all other paramters are ignored<br>
+If only barcode, discid or catno is provided all other parameters are ignored<br>
 
 ### Calling the class
 
@@ -12,13 +12,15 @@ search($title, $artist, $barcode, discid)<br>
 @parameter $artist input search artist text<br>
 @parameter $title  input search barcode numbers<br>
 @param $discid input discid from disc<br>
+@param $catno input catalog number from disc cover<br>
 
 `$music = new \Music\TitleSearch();`<br>
-`$results = $music->search("who made who", "AC/DC", "", ""); // title and artist`<br>
-`$results = $music->search("", "AC/DC", "", ""); // artist only`<br>
-`$results = $music->search("who made who", "", "", ""); // title only`<br>
-`$results = $music->search("", "", "724383065820", ""); // barcode, artist, title and discid are ignored`<br>
-`$results = $music->search("", "", "", "_Cd7d.1o6UmUZuuT9hwBXBS91KM-"); // discid, artist, title and barcode are ignored`<br>
+`$results = $music->search("who made who", "AC/DC", "", "", ""); // title and artist`<br>
+`$results = $music->search("", "AC/DC", "", "", ""); // artist only`<br>
+`$results = $music->search("who made who", "", "", "", ""); // title only`<br>
+`$results = $music->search("", "", "724383065820", "", ""); // barcode: artist, title and discid are ignored`<br>
+`$results = $music->search("", "", "", "_Cd7d.1o6UmUZuuT9hwBXBS91KM-", ""); // discid: artist, title and barcode are ignored`<br>
+`$results = $music->search("", "", "", "", "74321 28981 2"); // catno: artist, title, discid and barcode are ignored`<br>
 
 ### Config Options
 * $titleSearchAmount: 25 (this limits the search results), default: 25 , range:1-100 (1 and 100 included)<br>
