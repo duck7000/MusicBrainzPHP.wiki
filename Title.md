@@ -69,7 +69,7 @@ Cover Art image urls will be re directed!<br>
 >                 [0] => 8VcyV_HgVNgXje7IgY6NndMP8Tk-
 >                 [1] => GI8Gdv0JZhh9yZyvQMvrauUbz.I-
 >      [relations]          (array)  release relations like artists, composers and urls
->             [artist][category] =>   (array)  Artist info like composer or instrument players
+>             [credits][category][] =>   (array)  Artist info like composer or instrument players
 >                    [begin] =>      (string)  begin date
 >                    [end] =>        (string)  end date
 >                    [artist] =>     (array)   artist personal info
