@@ -46,6 +46,10 @@ Cover Art image urls will be re directed!<br>
 >      [releaseGroupId]     (string) c9673ff0-15b5-394d-a5ec-3d2a27dfce83
 >      [genres]             (array)  All genres for this release in indexed array
 >      [releaseGroupGenres] (array)  All release group genres for this release in indexed array
+>      [releaseGroupUrls] => Array()
+>          [0] => array()
+>              [type] => (string) e.g. wikidata
+>              [url] => (string) e.g https://www.wikidata.org/wiki/Q832786
 >      [tags]               (array)  All tags for this release in indexed array
 >      [labels]             (array)  All labels this release is released on
 >             [name] =>     (string) label name
@@ -77,9 +81,6 @@ Cover Art image urls will be re directed!<br>
 >                           [id] =>             (string) Artist ID
 >                           [disambiguation] => (string) short description
 >                    [attributes] => (array)   Additional info in indexed array
->             [url] =>      (array)  external urls like Amazon or discogs
->                    [type] =>  (string) mostly name of the url
->                    [url] =>   (int) url link
 >      [coverArt] => Array()
 >          [front] => Array()
 >              [id] =>          (int)
