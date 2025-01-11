@@ -8,8 +8,9 @@ Call the class with a release ID (mbid)
 ### fetchData
 This will fetch all data from a specific release ID<br>
 It has no parameters as the class itself is called with a release ID<br>
-Caching can be used, set cache to true in config<br>
+Caching can be used, set cache to true in config (Default: false)<br>
 Cover Art image urls will be re directed!<br>
+Lyric data is included if corresponding config setting is set to true (default: true)<br>
 `$results = $music->fetchData();`<br>
 @return Data[] array of all available data from this release ID<br>
      array[]
