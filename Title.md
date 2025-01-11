@@ -69,6 +69,7 @@ Cover Art image urls will be re directed!<br>
 >                          [id] =>          (string) Artist ID
 >                          [joinphrase] =>  (string) Featuring another artist
 >                    [length] =>   (int) track play length in seconds
+>                    [lyric] => (string) (Line breaks are included)
 >             [discids] => Array()
 >                 [0] => 8VcyV_HgVNgXje7IgY6NndMP8Tk-
 >                 [1] => GI8Gdv0JZhh9yZyvQMvrauUbz.I-
