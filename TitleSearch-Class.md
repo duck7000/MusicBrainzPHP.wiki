@@ -13,14 +13,16 @@ search($title, $artist, $barcode, discid)<br>
 @parameter $title  input search barcode numbers<br>
 @param $discid input discid from disc<br>
 @param $catno input catalog number from disc cover<br>
+@param $format input format type to override default config setting<br>
 
 `$music = new \Music\TitleSearch();`<br>
-`$results = $music->search("who made who", "AC/DC", "", "", ""); // title and artist`<br>
-`$results = $music->search("", "AC/DC", "", "", ""); // artist only`<br>
-`$results = $music->search("who made who", "", "", "", ""); // title only`<br>
-`$results = $music->search("", "", "724383065820", "", ""); // barcode: artist, title and discid are ignored`<br>
-`$results = $music->search("", "", "", "_Cd7d.1o6UmUZuuT9hwBXBS91KM-", ""); // discid: artist, title and barcode are ignored`<br>
-`$results = $music->search("", "", "", "", "74321 28981 2"); // catno: artist, title, discid and barcode are ignored`<br>
+`$results = $music->search("who made who", "AC/DC", "", "", "", ""); // title and artist`<br>
+`$results = $music->search("", "AC/DC", "", "", "", ""); // artist only`<br>
+`$results = $music->search("who made who", "", "", "", "", ""); // title only`<br>
+`$results = $music->search("", "", "724383065820", "", "", ""); // barcode: artist, title and discid are ignored`<br>
+`$results = $music->search("", "", "", "_Cd7d.1o6UmUZuuT9hwBXBS91KM-", "", ""); // discid: artist, title and barcode are ignored`<br>
+`$results = $music->search("", "", "", "", "74321 28981 2", ""); // catno: artist, title, discid and barcode are ignored`<br>
+`$results = $music->search("who made who", "", "", "", "", "Vinyl"); // example with format override`<br>
 
 ### Config Options
 * $titleSearchAmount: 25 (this limits the search results), default: 25 , range:1-100 (1 and 100 included)<br>
