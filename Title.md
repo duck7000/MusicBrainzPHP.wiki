@@ -109,3 +109,12 @@ Lyric data is included if corresponding config setting is set to true (default: 
 >                  [thumbUrl] =>    (string)  250 pixels image url
 >                  [mediumUrl] =>   (string)  500 pixels image url
 >                  [largeUrl] =>    (string)  1200 pixels image url
+>      [wikipedia] => Array()
+>          [summary] => Array()
+>              [0] => (string)
+>          [background] => Array()
+>              [0] => (string)
+>          [reception] => Array()
+>              [0] => (string)
+>          [personnel] => Array()
+>              [0] => (string)
