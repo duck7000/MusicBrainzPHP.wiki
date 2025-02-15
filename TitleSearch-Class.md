@@ -7,7 +7,7 @@ If only barcode, discid or catno is provided all other parameters are ignored<br
 
 ### Calling the class
 
-search($title, $artist, $barcode, discid)<br>
+search($title, $artist, $barcode, discid, $catno, $format)<br>
 @parameter $title  input search title text<br>
 @parameter $artist input search artist text<br>
 @parameter $title  input search barcode numbers<br>
