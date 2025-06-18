@@ -31,6 +31,7 @@ Results can be cached (set in config, see wiki)<br>
 `fetchReleaseGroups($artistId, $type);`<br>
 `@parameter string $artistId input artist ID found with searchArtist()`<br>
 `@parameter string $type Include only this type in search, exclude all others, Default: discography`<br>
+`@param string $sortOrder ASC or DESC, Default: ASC`<br>
 `Possible values for $type:`<br>
 >      album (only albums with strictly primarytype album are included, excluding all others)
 >      discography (only offical, EP and musicBrainz website defaults are included, excluding all others)
@@ -51,6 +52,7 @@ Results array is sorted on release date, oldest first<br>
 At the moment max results is 100 as paging is not possible<br>
 `fetchReleaseGroupsVarious($artistId);`<br>
 `@parameter string $artistId input artist ID found with searchArtist()`<br>
+`@param string $sortOrder ASC or DESC, Default: ASC`<br>
 `$results = $music->fetchReleaseGroupsVarious("66c662b6-6e2f-4930-8610-912e24c63ed1");`<br>
 `@return releaseGroups[] array of release groups`<br>
 >      [id]                  (string) release group ID
@@ -64,6 +66,7 @@ Results array is sorted on release date, oldest first<br>
 Results can be cached (set in config, see wiki)<br>
 `fetchReleaseGroups($relGroupId);`<br>
 `@parameter string $relGroupId input release group ID found with fetchReleaseGroups()`<br>
+`@param string $sortOrder ASC or DESC, Default: ASC`<br>
 `$results = $music->releaseGroupReleases("2b81e645-4586-4456-843a-9bc19a217470");`<br>
 `@return releaseGroupReleases[] array of release group releases`<br>
 >      [id]            (string) release ID
