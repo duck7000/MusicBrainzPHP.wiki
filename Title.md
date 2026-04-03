@@ -10,8 +10,6 @@ This will fetch all data from a specific release ID<br>
 It has no parameters as the class itself is called with a release ID<br>
 Caching can be used, set cache to true in config (Default: false)<br>
 Cover Art image urls will be re directed!<br>
-Lyric data is included for each track (if available) if corresponding config setting is set to true (default: true)<br>
-Wikipedia data is included (if available) if corresponding config setting is set to true (default: true)<br>
 `$results = $music->fetchData();`<br>
 @return Data[] array of all available data from this release ID<br>
      array[]
@@ -71,7 +69,6 @@ Wikipedia data is included (if available) if corresponding config setting is set
 >                          [id] =>          (string) Artist ID
 >                          [joinphrase] =>  (string) Featuring another artist
 >                    [length] =>   (int) track play length in seconds
->                    [lyric] => (string) (Line breaks are included)
 >             [discids] => Array()
 >                 [0] => 8VcyV_HgVNgXje7IgY6NndMP8Tk-
 >                 [1] => GI8Gdv0JZhh9yZyvQMvrauUbz.I-
@@ -110,12 +107,3 @@ Wikipedia data is included (if available) if corresponding config setting is set
 >                  [thumbUrl] =>    (string)  250 pixels image url
 >                  [mediumUrl] =>   (string)  500 pixels image url
 >                  [largeUrl] =>    (string)  1200 pixels image url
->      [wikipedia] => Array()
->          [summary] => Array()
->              [0] => (string)
->          [background] => Array()
->              [0] => (string)
->          [reception] => Array()
->              [0] => (string)
->          [personnel] => Array()
->              [0] => (string)
