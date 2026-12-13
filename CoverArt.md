@@ -7,20 +7,24 @@ It can also be used as stand alone class to fetch only cover image urls<br>
 `$music = new \Music\Cover();`<br>
 
 ### fetchCoverArt
-This will fetch cover urls from release or release group ID<br>
-@param $id (string) release or release group ID<br>
-@param $group (boolean) true: fetches release group urls, false: fetches release urls<br>
-Caching can be used, set cache to true in config<br>
-Cover Art image urls will be re directed!<br>
-Cover Art image urls are converted from http to https to prevent browser warnings<br>
+* This will fetch cover urls from release or release group ID
+* @param string $id release or release group ID
+* @param bool $group true: fetches release group urls, false: fetches release urls
+* @note Caching can be used, set cache to true in config
+* @note Cover Art image urls will be re directed!
 `$results = $music->fetchCoverArt($id, false);`<br>
-@return array (the array is the same for release and release group<br>
->             [front] =>     (array)  Front coverArt
+* @return array
+>             [Front] =>     (array)  Front coverArt
 >                    [id] =>           (string)  ID
 >                    [originalUrl] =>  (string)  Untouched image url
 >                    [thumbUrl] =>     (string)  thumb image url 250px
 >                    [mediumUrl] =>    (string)  medium image url 500px
->             [back] =>      (array)  Back coverArt
+>             [Back] =>      (array)  Back coverArt
+>                    [id] =>           (string)  ID
+>                    [originalUrl] =>  (string)  Untouched image url
+>                    [thumbUrl] =>     (string)  thumb image url 250px
+>                    [mediumUrl] =>    (string)  medium image url 500px
+>             [Booklet] =>      (array)
 >                    [id] =>           (string)  ID
 >                    [originalUrl] =>  (string)  Untouched image url
 >                    [thumbUrl] =>     (string)  thumb image url 250px
