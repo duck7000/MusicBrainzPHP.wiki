@@ -1,19 +1,18 @@
 ### Description of the working
 You can use this class to search on musicBrainz API<br>
 Search on title, artist, barcode, discid or catno (catalog number)<br>
-You can use this python script to get the discid: https://python-discid.readthedocs.io/en/latest/
+Python script to get the discid: https://python-discid.readthedocs.io/en/latest/
 Title and Artist can be combined or used single<br>
 If only barcode, discid or catno is provided all other parameters are ignored<br>
 
 ### Calling the class
-
-search($title, $artist, $barcode, discid, $catno, $format)<br>
-@parameter $title  input search title text<br>
-@parameter $artist input search artist text<br>
-@parameter $title  input search barcode numbers<br>
-@param $discid input discid from disc<br>
-@param $catno input catalog number from disc cover<br>
-@param $format input format type to override default config setting<br>
+* search($title, $artist, $barcode, discid, $catno, $format)
+* @param string $title  input search title text
+* @param string $artist input search artist text
+* @param string $title  input search barcode numbers
+* @param string $discid input discid from disc
+* @param string $catno input catalog number from disc cover
+* @param string $format input format type to override default config setting
 
 `$music = new \Music\TitleSearch();`<br>
 `$results = $music->search("who made who", "AC/DC", "", "", "", ""); // title and artist`<br>
@@ -46,11 +45,8 @@ search($title, $artist, $barcode, discid, $catno, $format)<br>
 >       VHS
 
 ### Results
-
-@return Title[] array of Titles<br>
-     array[]
+* @return array
 >       [0] => Array
->         (
 >             [id] => (string) be888c7d-47a6-40e3-bea8-5bd8ac2bd339
 >             [title] => (string) Past Present
 >             [artist] => (string) Clannad
@@ -59,21 +55,13 @@ search($title, $artist, $barcode, discid, $catno, $format)<br>
 >             [countryCode] => (string) XE
 >             [date] => (string) 1989
 >             [label] => Array
->                 (
 >                     [0] => Array
->                         (
->                             [id] => 1ca5ed29-e00b-4ea5-b817-0bcca0e04946
->                             [name] => RCA
->                         )
->                 )
+>                             [id] => (string) 1ca5ed29-e00b-4ea5-b817-0bcca0e04946
+>                             [name] => (string) RCA
 >             [catalogNumber] => Array
->                 (
->                     [0] => 74321 28981 2
->                 )
+>                     [0] => (string) 74321 28981 2
 >             [barcode] => (string) 743212898125
 >             [primaryType] => (string) Album
 >             [secondaryType] => Array
->                 (
->                     [0] => Compilation
->                 )
->             [status] => Official
+>                     [0] => (string) Compilation
+>             [status] => (string) Official
