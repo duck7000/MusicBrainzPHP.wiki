@@ -6,11 +6,10 @@ Call the class with a artist ID (arid)
 `$music = new \Music\Artist("66c662b6-6e2f-4930-8610-912e24c63ed1");`<br>
 
 ### fetchArtistBio
-This will fetch all biography info from an artist/group<br>
-@param string $artistId Artist id (for example found with the search method)<br>
+* This will fetch all biography info from an artist/group
+* @param string $artistId Artist id (for example found with the search method)
 `$results = $music->fetchArtistBio();`<br>
-@return Data[] array of all available data from this artist or group<br>
-     array
+* @return array
 >      [name]             (string) Artist or group name
 >      [id]               (string) Artist or group Id
 >      [type]             (string) Artist or group type e.g person or group
@@ -19,7 +18,7 @@ This will fetch all biography info from an artist/group<br>
 >      [lifespan]         (array)  Artist or group life span
 >             [begin]     (string) Artist or group begin date
 >             [end]       (string) Artist or group end date
->             [ended]     (boolean) True indicates if the group or artist is ended/died
+>             [ended]     (bool) True indicates if the group or artist is ended/died
 >      [area] (array) area of this artist
 >             [id]   (string) area id
 >             [name] (string) city
