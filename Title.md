@@ -6,13 +6,11 @@ Call the class with a release ID (mbid)
 `$music = new \Music\Title("649808bf-d4de-3717-80d1-ea016f7bb278");`<br>
 
 ### fetchData
-This will fetch all data from a specific release ID<br>
-It has no parameters as the class itself is called with a release ID<br>
-Caching can be used, set cache to true in config (Default: false)<br>
-Cover Art image urls will be re directed!<br>
 `$results = $music->fetchData();`<br>
-@return Data[] array of all available data from this release ID<br>
-     array[]
+* This will fetch all data from a specific release ID
+* Caching can be used, set cache to true in config (Default: false)
+* @note Cover Art image urls will be re directed!
+* @return array
 >      [id]                 (string) release id
 >      [title]              (string) release name
 >      [artist]             (array)  release artist(s) or group name
@@ -20,17 +18,6 @@ Cover Art image urls will be re directed!<br>
 >             [id] =>   (string) Artist or group ID
 >             [alias] => Array (string)
 >                 [0] => AC DC
->                 [1] => AC-DC
->                 [2] => AC.DC
->                 [3] => AC/DC
->                 [4] => AC?DC
->                 [5] => ACDC
->                 [6] => AC\DC
->                 [7] => AC|DC
->                 [8] => AC⚡DC
->                 [9] => AC⚡︎DC
->                 [10] => Acca Dacca
->                 [11] => Akka Dakka
 >      [year]               (int)    release year
 >      [date]               (string) date of this specific release e.g 1988, 1988-10-01, 1988-10
 >      [firstReleaseDate]   (string) release group first release date
@@ -58,6 +45,7 @@ Cover Art image urls will be re directed!<br>
 >             [code] =>     (string) label code
 >             [catalog] =>  (string) label catalog number
 >      [media]              (array)  release format and tracks
+>          [0] array
 >             [mediumTitle] => live from atlantic studios
 >             [format] =>   (string) format like cd or vinyl
 >             [tracks] =>   (array)  tracks
@@ -96,12 +84,6 @@ Cover Art image urls will be re directed!<br>
 >              [largeUrl] =>    (string)  1200 pixels image url
 >          [booklet] => Array()
 >              [0] => Array()
->                  [id] =>          (int)
->                  [originalUrl] => (string)  Untouched image url
->                  [thumbUrl] =>    (string)  250 pixels image url
->                  [mediumUrl] =>   (string)  500 pixels image url
->                  [largeUrl] =>    (string)  1200 pixels image url
->              [1] => Array()
 >                  [id] =>          (int)
 >                  [originalUrl] => (string)  Untouched image url
 >                  [thumbUrl] =>    (string)  250 pixels image url
